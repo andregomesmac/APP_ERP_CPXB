@@ -1,0 +1,160 @@
+[03-Apr-2026 16:56:03 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:03 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:04 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:04 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:07 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:07 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:07 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:07 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:08 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:08 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:08 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:08 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:42 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:42 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:43 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:43 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:45 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:45 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:45 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:45 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:45 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:45 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:46 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:46 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:46 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:46 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:46 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 16:56:46 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:05:54 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:05:54 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:17:09 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:17:09 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:17:10 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:17:10 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:24:50 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:24:50 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:26:05 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:26:05 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:27:39 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:27:39 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:59:02 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:59:02 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:59:05 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 17:59:05 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 18:01:08 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 18:01:08 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 18:01:09 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 18:01:09 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 18:01:11 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 18:01:11 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 18:48:14 America/Fortaleza] PHP Warning:  require_once(./Config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[03-Apr-2026 18:48:14 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required './Config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:31:37 America/Fortaleza] PHP Warning:  require_once(../config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:31:37 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:32:52 America/Fortaleza] PHP Warning:  require_once(../config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:32:52 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:33:02 America/Fortaleza] PHP Warning:  require_once(../config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:33:02 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:33:04 America/Fortaleza] PHP Warning:  require_once(../config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:33:04 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 3
+[07-Apr-2026 14:34:01 America/Fortaleza] PHP Warning:  require_once(../config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 9
+[07-Apr-2026 14:34:01 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 9
+[07-Apr-2026 14:34:16 America/Fortaleza] PHP Warning:  require_once(../config/config.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 9
+[07-Apr-2026 14:34:16 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../config/config.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/index.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/index.php on line 9

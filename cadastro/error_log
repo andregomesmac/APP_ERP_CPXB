@@ -1,0 +1,64 @@
+[06-Apr-2026 23:45:25 America/Sao_Paulo] Erro Crítico no Banco (Onboarding): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'razao_social' in 'field list'
+[06-Apr-2026 23:46:34 America/Sao_Paulo] Erro Crítico no Banco (Onboarding): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'razao_social' in 'field list'
+[07-Apr-2026 00:05:02 America/Sao_Paulo] Erro no Onboarding (SQL): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'field list'
+[07-Apr-2026 00:11:23 America/Sao_Paulo] Erro no Onboarding (SQL): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_validade' in 'field list'
+[07-Apr-2026 01:15:18 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php:69
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php(69): PDO->prepare('SELECT * FROM p...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php on line 69
+[07-Apr-2026 01:15:21 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php:69
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php(69): PDO->prepare('SELECT * FROM p...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php on line 69
+[07-Apr-2026 01:17:16 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php:87
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php(87): PDO->prepare('SELECT * FROM p...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php on line 87
+[07-Apr-2026 01:17:18 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php:87
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php(87): PDO->prepare('SELECT * FROM p...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/produtos.php on line 87
+[07-Apr-2026 13:06:59 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hg5feb70_erp_cpxb.fornecedores' doesn't exist in /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php:67
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php(67): PDO->prepare('SELECT * FROM f...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php on line 67
+[07-Apr-2026 13:07:03 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php:110
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php(110): PDO->prepare('SELECT * FROM v...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php on line 110
+[07-Apr-2026 13:12:14 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php:110
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php(110): PDO->prepare('SELECT * FROM v...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php on line 110
+[07-Apr-2026 13:12:17 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hg5feb70_erp_cpxb.fornecedores' doesn't exist in /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php:67
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php(67): PDO->prepare('SELECT * FROM f...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php on line 67
+[07-Apr-2026 13:31:01 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php:110
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php(110): PDO->prepare('SELECT * FROM v...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php on line 110
+[07-Apr-2026 17:26:47 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hg5feb70_erp_cpxb.fornecedores' doesn't exist in /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php:67
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php(67): PDO->prepare('SELECT * FROM f...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/fornecedores.php on line 67
+[07-Apr-2026 17:36:51 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php:110
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php(110): PDO->prepare('SELECT * FROM v...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php on line 110
+[07-Apr-2026 17:37:32 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php:110
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php(110): PDO->prepare('SELECT * FROM v...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/cadastro/veiculos.php on line 110

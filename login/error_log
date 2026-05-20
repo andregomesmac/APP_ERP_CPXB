@@ -1,0 +1,17 @@
+[07-Apr-2026 00:14:08 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'e.razao_social' in 'field list' in /home2/hg5feb70/erp.cpxb.com.br/login/auth.php:25
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/login/auth.php(25): PDO->prepare('SELECT u.*, e.p...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/login/auth.php on line 25
+[08-May-2026 11:45:09 America/Fortaleza] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home2/hg5feb70/erp.cpxb.com.br/login/index.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/login/index.php on line 7
+[08-May-2026 11:45:10 America/Fortaleza] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home2/hg5feb70/erp.cpxb.com.br/login/index.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/login/index.php on line 7
+[08-May-2026 11:45:16 America/Fortaleza] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home2/hg5feb70/erp.cpxb.com.br/login/index.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/login/index.php on line 7

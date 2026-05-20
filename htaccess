@@ -1,0 +1,17 @@
+# Arquivo: /.htaccess
+RewriteEngine On
+
+# Define a base como a raiz do subdomínio
+RewriteBase /
+
+# Impedir listagem de diretórios
+Options -Indexes
+
+# Bloqueio de segurança para diretórios sensíveis (minúsculas)
+RewriteRule ^config(/|$) - [F,L]
+RewriteRule ^storage(/|$) - [F,L]
+RewriteRule ^api/.*\.php$ - [NC]
+
+# Roteamento padrão se arquivo não existir
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d

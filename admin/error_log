@@ -1,0 +1,381 @@
+[07-Apr-2026 00:27:57 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:31
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/index.php(31): PDO->prepare('SELECT COUNT(id...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/index.php on line 31
+[07-Apr-2026 00:31:29 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:34
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/index.php(34): PDO->prepare('SELECT COUNT(id...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/index.php on line 34
+[07-Apr-2026 00:31:31 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:34
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/index.php(34): PDO->prepare('SELECT COUNT(id...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/index.php on line 34
+[07-Apr-2026 00:31:39 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:34
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/index.php(34): PDO->prepare('SELECT COUNT(id...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/index.php on line 34
+[07-Apr-2026 13:04:49 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 13:05:02 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 13:05:49 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 13:06:17 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estoque_minimo' in 'field list' in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php:86
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php(86): PDO->prepare('SELECT id, codi...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php on line 86
+[07-Apr-2026 13:06:19 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estoque_minimo' in 'field list' in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php:86
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php(86): PDO->prepare('SELECT id, codi...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php on line 86
+[07-Apr-2026 13:06:23 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estoque_minimo' in 'field list' in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php:86
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php(86): PDO->prepare('SELECT id, codi...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php on line 86
+[07-Apr-2026 13:07:35 America/Sao_Paulo] PHP Warning:  Undefined array key "nome_fantasia" in /home2/hg5feb70/erp.cpxb.com.br/admin/configuracoes.php on line 157
+[07-Apr-2026 13:11:14 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 13:11:33 America/Sao_Paulo] PHP Warning:  Undefined array key "nome_fantasia" in /home2/hg5feb70/erp.cpxb.com.br/admin/configuracoes.php on line 157
+[07-Apr-2026 13:12:25 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estoque_minimo' in 'field list' in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php:86
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php(86): PDO->prepare('SELECT id, codi...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php on line 86
+[07-Apr-2026 13:12:40 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 13:30:24 America/Sao_Paulo] PHP Warning:  Undefined array key "nome_fantasia" in /home2/hg5feb70/erp.cpxb.com.br/admin/configuracoes.php on line 157
+[07-Apr-2026 13:32:06 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estoque_minimo' in 'field list' in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php:86
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php(86): PDO->prepare('SELECT id, codi...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php on line 86
+[07-Apr-2026 13:32:27 America/Sao_Paulo] PHP Warning:  Undefined array key "nome_fantasia" in /home2/hg5feb70/erp.cpxb.com.br/admin/configuracoes.php on line 157
+[07-Apr-2026 14:28:31 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:32:17 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:32:44 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:32:46 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:32:48 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:33:08 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:33:10 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:33:12 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:38:17 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 14:38:19 America/Sao_Paulo] Erro Crítico Dashboard: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+[07-Apr-2026 17:14:01 America/Sao_Paulo] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'estoque_minimo' in 'field list' in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php:86
+Stack trace:
+#0 /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php(86): PDO->prepare('SELECT id, codi...')
+#1 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/consulta_estoque.php on line 86
+[08-Apr-2026 08:15:41 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 141
+[08-Apr-2026 08:15:41 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 141
+[08-Apr-2026 08:16:55 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 141
+[08-Apr-2026 08:16:55 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 141
+[08-Apr-2026 08:17:36 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 141
+[08-Apr-2026 08:17:36 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 141
+[08-Apr-2026 08:26:39 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 141
+[08-Apr-2026 08:26:39 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 141
+[08-Apr-2026 08:29:49 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 220
+[08-Apr-2026 08:29:49 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 220
+[08-Apr-2026 08:33:22 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 229
+[08-Apr-2026 08:33:22 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 229
+[08-Apr-2026 08:38:09 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 231
+[08-Apr-2026 08:38:09 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 231
+[08-Apr-2026 08:40:14 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 233
+[08-Apr-2026 08:40:14 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 233
+[08-Apr-2026 18:55:32 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 233
+[08-Apr-2026 18:55:32 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 233
+[08-Apr-2026 18:55:43 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 233
+[08-Apr-2026 18:55:43 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 233
+[08-Apr-2026 19:04:13 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 144
+[08-Apr-2026 19:04:13 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 144
+[08-Apr-2026 19:04:19 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 144
+[08-Apr-2026 19:04:19 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 144
+[08-Apr-2026 19:04:26 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 144
+[08-Apr-2026 19:04:26 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 144
+[08-Apr-2026 19:13:59 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 167
+[08-Apr-2026 19:13:59 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 167
+[08-Apr-2026 19:14:01 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 167
+[08-Apr-2026 19:14:01 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 167
+[08-Apr-2026 19:14:16 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 167
+[08-Apr-2026 19:14:16 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 167
+[08-Apr-2026 19:17:38 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:17:38 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:18:16 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:18:16 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:18:17 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:18:17 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:19:45 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:19:45 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:19:47 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:19:47 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:19:52 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:19:52 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 170
+[08-Apr-2026 19:22:41 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 175
+[08-Apr-2026 19:22:41 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 175
+[08-Apr-2026 19:22:43 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 175
+[08-Apr-2026 19:22:43 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 175
+[08-Apr-2026 19:25:31 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 186
+[08-Apr-2026 19:25:31 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 186
+[08-Apr-2026 19:25:33 America/Sao_Paulo] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 186
+[08-Apr-2026 19:25:33 America/Sao_Paulo] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 186
+[09-Apr-2026 07:45:39 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 7
+[09-Apr-2026 07:45:39 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 7
+[09-Apr-2026 07:45:45 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfse.php on line 6
+[09-Apr-2026 07:45:45 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfse.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfse.php on line 6
+[09-Apr-2026 07:45:46 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 6
+[09-Apr-2026 07:45:46 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 6
+[09-Apr-2026 07:45:48 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php on line 6
+[09-Apr-2026 07:45:48 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php on line 6
+[09-Apr-2026 08:14:44 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 7
+[09-Apr-2026 08:14:44 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php:7
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 7
+[09-Apr-2026 08:18:15 America/Sao_Paulo] PHP Parse error:  syntax error, unexpected identifier "version" in /home2/hg5feb70/erp.cpxb.com.br/classes/SefazTransmitter.php on line 117
+[09-Apr-2026 08:18:16 America/Sao_Paulo] PHP Parse error:  syntax error, unexpected identifier "version" in /home2/hg5feb70/erp.cpxb.com.br/classes/SefazTransmitter.php on line 117
+[09-Apr-2026 08:48:49 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 6
+[09-Apr-2026 08:48:49 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 6
+[09-Apr-2026 08:51:17 America/Fortaleza] PHP Parse error:  syntax error, unexpected identifier "version" in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 607
+[09-Apr-2026 08:51:19 America/Fortaleza] PHP Parse error:  syntax error, unexpected identifier "version" in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 607
+[09-Apr-2026 08:58:24 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfse.php on line 6
+[09-Apr-2026 08:58:24 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfse.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfse.php on line 6
+[09-Apr-2026 13:17:21 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 6
+[09-Apr-2026 13:17:21 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 6
+[09-Apr-2026 13:17:25 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 6
+[09-Apr-2026 13:17:25 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 6
+[09-Apr-2026 13:45:03 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 11
+[09-Apr-2026 13:45:03 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php:11
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 11
+[09-Apr-2026 13:45:09 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 11
+[09-Apr-2026 13:45:09 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php:11
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_cte.php on line 11
+[09-Apr-2026 13:51:43 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php on line 6
+[09-Apr-2026 13:51:43 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php on line 6
+[09-Apr-2026 13:51:52 America/Sao_Paulo] PHP Warning:  require_once(../classes/SefazSigner.php): Failed to open stream: No such file or directory in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php on line 6
+[09-Apr-2026 13:51:52 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Failed opening required '../classes/SefazSigner.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php:6
+Stack trace:
+#0 {main}
+  thrown in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_mdfe.php on line 6
+[09-Apr-2026 14:28:33 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 233
+[09-Apr-2026 14:28:33 America/Sao_Paulo] PHP Warning:  Undefined array key "recursos" in /home2/hg5feb70/erp.cpxb.com.br/admin/planos.php on line 233
+[09-Apr-2026 16:17:48 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:100) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:17:55 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:100) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:17:57 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/relatorio_ponto.php:60) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:24:15 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:100) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:24:27 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:100) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:25:01 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:100) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:25:11 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:100) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:25:56 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:100) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:25:59 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/index.php:100) in /home2/hg5feb70/erp.cpxb.com.br/includes/sidebar.php on line 61
+[09-Apr-2026 16:43:54 America/Sao_Paulo] Pagamento gerado | Empresa ID: 1 | Plano Alvo: 2 | Link: https://www.asaas.com/i/uy84ycwa3nu75ff4
+[09-Apr-2026 16:44:30 America/Sao_Paulo] Pagamento gerado | Empresa ID: 1 | Plano Alvo: 1 | Link: https://www.asaas.com/i/wwyz8eqf0nwfcaee
+[10-Apr-2026 08:30:40 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "," in /home2/hg5feb70/erp.cpxb.com.br/admin/pdv.php on line 80
+[10-Apr-2026 08:30:45 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "," in /home2/hg5feb70/erp.cpxb.com.br/admin/pdv.php on line 80
+[10-Apr-2026 08:30:47 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "," in /home2/hg5feb70/erp.cpxb.com.br/admin/pdv.php on line 80
+[10-Apr-2026 08:30:49 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "," in /home2/hg5feb70/erp.cpxb.com.br/admin/pdv.php on line 80
+[10-Apr-2026 08:31:27 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "," in /home2/hg5feb70/erp.cpxb.com.br/admin/pdv.php on line 80
+[24-Apr-2026 07:40:55 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[24-Apr-2026 07:40:55 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[24-Apr-2026 07:41:45 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[24-Apr-2026 07:41:45 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[24-Apr-2026 07:41:45 America/Sao_Paulo] Erro Fiscal ERP: SQLSTATE[22001]: String data, right truncated: 1406 Data too long for column 'id_csc' at row 1
+[24-Apr-2026 07:42:06 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[24-Apr-2026 07:42:06 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[24-Apr-2026 12:02:18 America/Sao_Paulo] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/hg5feb70/erp.cpxb.com.br/config/config.php on line 30
+[24-Apr-2026 12:02:18 America/Sao_Paulo] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/hg5feb70/erp.cpxb.com.br/config/session.php on line 6
+[24-Apr-2026 12:02:18 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php:1) in /home2/hg5feb70/erp.cpxb.com.br/config/session.php on line 11
+[24-Apr-2026 12:28:52 America/Sao_Paulo] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/hg5feb70/erp.cpxb.com.br/config/config.php on line 30
+[24-Apr-2026 12:28:52 America/Sao_Paulo] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/hg5feb70/erp.cpxb.com.br/config/session.php on line 6
+[24-Apr-2026 12:28:52 America/Sao_Paulo] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php:1) in /home2/hg5feb70/erp.cpxb.com.br/config/session.php on line 11
+[24-Apr-2026 12:43:08 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 548
+[24-Apr-2026 13:08:20 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 548
+[24-Apr-2026 19:22:02 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 548
+[24-Apr-2026 19:35:12 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 548
+[24-Apr-2026 20:22:54 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:25:08 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:25:45 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:25:48 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:26:16 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:28:11 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:28:13 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:31:09 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:31:51 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:31:51 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 463
+[24-Apr-2026 20:45:30 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:45:30 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:45:36 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:45:36 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:46:50 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:46:50 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:47:20 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:47:20 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:48:38 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:48:38 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:48:56 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:48:56 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 20:48:56 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 21:01:32 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[24-Apr-2026 21:01:32 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[24-Apr-2026 21:01:36 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 21:01:36 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 21:01:36 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 21:05:32 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[24-Apr-2026 21:05:32 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[24-Apr-2026 21:15:23 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 21:15:23 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 21:15:23 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 23:40:49 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 23:40:49 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 23:42:26 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 23:42:26 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 23:47:52 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 23:47:52 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[24-Apr-2026 23:52:24 America/Sao_Paulo] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfce.php on line 433
+[25-Apr-2026 10:00:44 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[25-Apr-2026 10:00:44 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[27-Apr-2026 20:48:01 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 192
+[27-Apr-2026 20:59:25 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 192
+[27-Apr-2026 21:07:53 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 192
+[27-Apr-2026 21:08:15 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 192
+[27-Apr-2026 21:47:36 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 192
+[27-Apr-2026 22:03:55 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 192
+[27-Apr-2026 22:25:05 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 192
+[27-Apr-2026 22:34:12 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 192
+[27-Apr-2026 23:02:51 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 193
+[28-Apr-2026 00:28:41 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 24 in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 727
+[28-Apr-2026 00:28:44 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 24 in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 727
+[28-Apr-2026 00:29:42 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 24 in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 729
+[28-Apr-2026 00:30:00 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 24 in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 729
+[28-Apr-2026 00:30:53 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 24 in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 729
+[28-Apr-2026 00:31:01 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 24 in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 729
+[28-Apr-2026 00:31:52 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 24 in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 729
+[28-Apr-2026 00:32:32 America/Fortaleza] PHP Fatal error:  Cannot use try without catch or finally in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 31
+[28-Apr-2026 00:32:35 America/Fortaleza] PHP Fatal error:  Cannot use try without catch or finally in /home2/hg5feb70/erp.cpxb.com.br/admin/emissao_nfe.php on line 31
+[28-Apr-2026 00:43:19 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[28-Apr-2026 00:43:19 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[28-Apr-2026 00:47:05 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[28-Apr-2026 00:47:05 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[28-Apr-2026 00:48:05 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 193
+[28-Apr-2026 01:02:38 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 193
+[28-Apr-2026 08:35:34 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 193
+[28-Apr-2026 08:54:33 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 193
+[28-Apr-2026 08:55:48 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[28-Apr-2026 08:55:48 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 36
+[28-Apr-2026 15:20:18 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 193
+[28-Apr-2026 15:22:34 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 193
+[28-Apr-2026 15:28:39 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 193
+[28-Apr-2026 16:24:18 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 197
+[28-Apr-2026 16:34:50 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 16:59:58 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 34
+[28-Apr-2026 16:59:58 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[28-Apr-2026 17:00:14 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 17:51:45 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 17:52:38 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 17:54:16 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 17:58:25 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 18:04:46 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 18:25:08 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 18:25:17 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[28-Apr-2026 20:41:37 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[29-Apr-2026 09:37:12 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[30-Apr-2026 15:46:15 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[30-Apr-2026 15:46:24 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[04-May-2026 07:28:15 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 34
+[04-May-2026 07:28:15 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[11-May-2026 12:12:08 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_pis" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 34
+[11-May-2026 12:12:08 America/Sao_Paulo] PHP Warning:  Undefined array key "aliquota_cofins" in /home2/hg5feb70/erp.cpxb.com.br/admin/fiscal.php on line 35
+[11-May-2026 12:12:53 America/Sao_Paulo] PHP Deprecated:  preg_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 122
+[11-May-2026 12:12:53 America/Sao_Paulo] PHP Warning:  Undefined array key "razao_social" in /home2/hg5feb70/erp.cpxb.com.br/admin/historico_notas.php on line 183
+[13-May-2026 11:34:51 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:34:51 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:34:51 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:35:48 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:35:49 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:43:31 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:43:31 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:44:19 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:44:19 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:47:44 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:47:44 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:54:39 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:54:39 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:56:08 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:56:08 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:56:09 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:56:42 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:56:43 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 11:56:43 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:00:32 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:00:32 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:00:32 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:10:08 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:10:08 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:10:09 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:12:44 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:12:44 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:12:45 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:30:39 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:30:40 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:30:40 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:32:57 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:32:57 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 12:32:58 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 23:15:32 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 23:15:32 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[13-May-2026 23:15:33 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 112
+[14-May-2026 15:18:46 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 15:18:46 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 15:18:47 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 15:25:40 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 15:25:41 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 15:25:42 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 18:47:22 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 18:47:22 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 18:47:23 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 18:48:39 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 18:48:39 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 18:48:40 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 19:45:55 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 19:45:56 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[14-May-2026 19:45:56 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 17:54:39 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 17:54:40 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 17:54:40 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 18:01:38 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 18:01:39 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 18:01:40 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 21:31:07 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 21:31:08 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
+[15-May-2026 21:31:08 America/Sao_Paulo] PHP Warning:  Attempt to read property "vNF" on null in /home2/hg5feb70/erp.cpxb.com.br/admin/importar_xml.php on line 148
